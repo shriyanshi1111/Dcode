@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Map Website</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="font-sans">
+  <header class="fixed top-0 left-0 w-full bg-white shadow-md z-50">
+    <div class="container mx-auto flex justify-between items-center py-4 px-6">
+      <a href="#home" class="text-lg font-bold text-blue-600 hover:text-blue-800">Home</a>
+      <a href="#about" class="text-lg font-medium text-blue-600 hover:text-blue-800">About Me</a>
+    </div>
+  </header>
+
+  <section id="home" class="flex items-center justify-center h-screen bg-blue-100 text-center px-6">
+    <div>
+      <h1 class="text-5xl font-bold text-blue-700 mb-4">Welcome to My College Map</h1>
+      <p class="text-lg text-gray-700 max-w-xl mx-auto mb-6">
+        Explore different places of my college by scrolling down.
+        Hover or tap on circles to learn more about each spot!
+      </p>
+      <a href="#map"
+        class="inline-block bg-blue-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-blue-700 transition">
+        Explore Map
+      </a>
+    </div>
+  </section>
+
+  <section id="map" class="relative py-20 bg-gray-100">
+    <div class="container mx-auto text-center mb-8">
+      <h2 class="text-3xl font-bold text-gray-800 mb-4">College Map</h2>
+      <p class="text-gray-600">Click on the circles to explore places in the campus.</p>
+    </div>
+
+    <div class="map-container relative mx-auto max-w-4xl">
+      <img src="./NsutMap.png" alt="College Map" class="w-full rounded-lg shadow-lg">
+
+      <a href="#Lake">
+        <div
+          class="absolute top-[2%] left-[61%] w-[4%] aspect-square rounded-full bg-red-500/70 hover:bg-red-600 cursor-pointer"
+          title="Lake"></div>
+      </a>
+      <a href="#nescafe">
+        <div
+          class="absolute top-[46%] left-[37%] w-[4%] aspect-square rounded-full bg-green-500/70 hover:bg-green-600 cursor-pointer"
+          title="Nescafe"></div>
+      </a>
+      <a href="#sports">
+        <div
+          class="absolute top-[70%] left-[90%] w-[4%] aspect-square rounded-full bg-yellow-500/70 hover:bg-yellow-600 cursor-pointer"
+          title="Sports Ground"></div>
+      </a>
+      <a href="#Mandir">
+        <div
+          class="absolute top-[20%] left-[65%] w-[4%] aspect-square rounded-full bg-purple-500/70 hover:bg-purple-600 cursor-pointer"
+          title="Mandir"></div>
+      </a>
+      <a href="#Fountain">
+        <div
+          class="absolute top-[54%] left-[55%] w-[4%] aspect-square rounded-full bg-blue-500/70 hover:bg-blue-600 cursor-pointer"
+          title="Fountain"></div>
+      </a>
+    </div>
+  </section>
+  <section id="Mandir" class="container mx-auto px-6 py-16 flex flex-col md:flex-row items-center gap-10">
+    <div class="md:w-1/2">
+      <img src="./Mandir.jpg" alt="Mandir" class="rounded-xl shadow-lg w-full h-auto">
+    </div>
+    <!-- Text -->
+    <div class="md:w-1/2">
+      <h2 class="text-3xl font-bold text-gray-800 mb-4">Mandir</h2>
+      <p class="text-gray-600 leading-relaxed">
+        Shri yeh khud likh Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel dicta quibusdam accusamus esse consectetur porro temporibus quae at, impedit earum ducimus nam ea mollitia aut ratione veritatis debitis, doloremque sapiente!
+      </p>
+    </div>
+  </section>
+  <section id="Lake" class="container mx-auto px-6 py-16 flex flex-col md:flex-row items-center gap-10">
+    
+    <div class="md:w-1/2">
+      <img src="./lake.jpg" alt="Lake" class="rounded-xl shadow-lg w-full h-auto">
+    </div>
+    <div class="md:w-1/2">
+      <h2 class="text-3xl font-bold text-gray-800 mb-4">Lake</h2>
+      <p class="text-gray-600 leading-relaxed">
+        khud likho Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt harum tempora accusamus quia a in magnam odio libero ut, asperiores voluptate corporis enim. Aliquid voluptatem nobis maiores earum deserunt cum.
+      </p>
+    </div>
+  </section>
+  <section id="Fountain" class="container mx-auto px-6 py-16 flex flex-col md:flex-row items-center gap-10">
+    <div class="md:w-1/2">
+      <img src="./fountain.jpg" alt="Fountain" class="rounded-xl shadow-lg w-full h-auto">
+    </div>
+    <div class="md:w-1/2">
+      <h2 class="text-3xl font-bold text-gray-800 mb-4">Fountain</h2>
+      <p class="text-gray-600 leading-relaxed">
+        chal ab yeh bhi likh hi le Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse fugiat illum voluptatum sunt quas minus eos nisi harum maxime quaerat, accusantium asperiores incidunt autem officiis nobis atque sapiente. Ut, aliquid?
+      </p>
+    </div>
+  </section>
+  <section id="nescafe" class="container mx-auto px-6 py-16 flex flex-col md:flex-row items-center gap-10">
+    <div class="md:w-1/2">
+      <img src="./nescafe.jpg" alt="Topic 1" class="rounded-xl shadow-lg w-full h-auto">
+    </div>
+    <div class="md:w-1/2">
+      <h2 class="text-3xl font-bold text-gray-800 mb-4">Nescafe</h2>
+      <p class="text-gray-600 leading-relaxed">
+        chalo likhte raho ruko mat Lorem ipsum dolor sit amet consectetur adipisicing elit. Veniam deserunt tenetur repellendus odio. Assumenda repudiandae eveniet commodi delectus molestiae facere esse aut dolores maiores, voluptates illo nam explicabo placeat consequuntur?
+      </p>
+    </div>
+  </section>
+  <section id="sports" class="container mx-auto px-6 py-16 flex flex-col md:flex-row items-center gap-10">
+    <div class="md:w-1/2">
+      <img src="./sports.jpg" alt="Topic 1" class="rounded-xl shadow-lg w-full h-auto">
+    </div>
+    <div class="md:w-1/2">
+      <h2 class="text-3xl font-bold text-gray-800 mb-4">Sports Ground</h2>
+      <p class="text-gray-600 leading-relaxed">
+       chal ab itna likha hai yeh bhi likhle Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime voluptates dicta, a error, voluptas natus modi ad iusto earum impedit suscipit commodi illo saepe aliquam culpa ducimus corporis odit eius.
+      </p>
+    </div>
+  </section>
+  <section id="about" class="py-20 bg-white text-center">
+    <div class="container mx-auto">
+      <h2 class="text-3xl font-bold text-gray-800 mb-4">About Me</h2>
+      <p class="text-gray-600 max-w-2xl mx-auto">
+        Hi, I’m Shriyanshi baki khud likh le shri
+      </p>
+    </div>
+  </section>
+
+</body>
+
+</html>
